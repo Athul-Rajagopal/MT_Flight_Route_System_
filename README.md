@@ -99,7 +99,7 @@ Each `RouteNode` represents **one position** within a route.
 ---
 
 ## 1️⃣ Add Route Node  
-**URL:** `/add-route-node/`
+**URL:** `/`
 
 Used to **create or update** a route node.
 
@@ -137,5 +137,8 @@ Finds the **Nth node** to the **left** or **right** from a given airport.
 
 Computes the **shortest duration path** between two airports in a route.
 
+## 4️⃣ Longest Path  
+**URL:** `/longest-path/`
 
+Computes the **longest duration path** between two airports in the provided route.
 
