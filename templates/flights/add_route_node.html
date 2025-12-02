@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Add Route Node</h2>
+{% if msg %}<p class="success">{{ msg }}</p>{% endif %}
+<form method="post">{% csrf_token %}
+  {{ form.as_p }}
+  <button type="submit">Save</button>
+</form>
+<hr/>
+<p>Tip: Add nodes with the same route name and increasing positions to form a route.</p>
+{% endblock %}

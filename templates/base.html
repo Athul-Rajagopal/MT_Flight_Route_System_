@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Flight Tools{% endblock %}</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: #f7f7f7;
+            color: #333;
+        }
+
+        header {
+            background: #ffffff;
+            border-bottom: 1px solid #ddd;
+            padding: 12px 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 20px;
+            font-weight: normal;
+        }
+
+        nav {
+            margin-top: 6px;
+        }
+
+        nav a {
+            margin-right: 15px;
+            text-decoration: none;
+            color: #555;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding: 20px;
+            font-size: 13px;
+            text-align: center;
+            color: #666;
+            border-top: 1px solid #ddd;
+        }
+
+        /* Optional clean box for forms/results */
+        .box {
+            background: #fff;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+        }
+
+        button {
+            padding: 8px 16px;
+            background: #3f81e0;
+            border: none;
+            color: white;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        button:hover {
+            background: #2d67bb;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Flight Tools</h1>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/shortest-path/">Shortest Path</a>
+        <a href="/nth-search/">N-th Node</a>
+        <a href="/longest-node/">Longest Node</a>
+    </nav>
+</header>
+
+<div class="container">
+    {% block content %}{% endblock %}
+</div>
+
+<footer>
+    Flight Tools — Django Example © 2025
+</footer>
+
+</body>
+</html>

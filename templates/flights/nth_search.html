@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Nth Left/Right Search</h2>
+<form method="post">{% csrf_token %}
+  {{ form.as_p }}
+  <button type="submit">Search</button>
+</form>
+
+{% if error %}
+  <p style="color:red">{{ error }}</p>
+{% endif %}
+
+{% if result %}
+  <h3>Result</h3>
+  <p>Airport: {{ result.airport_code }}, Position: {{ result.position }}, Duration to next: {{ result.duration_to_next }} minutes</p>
+{% endif %}
+{% endblock %}

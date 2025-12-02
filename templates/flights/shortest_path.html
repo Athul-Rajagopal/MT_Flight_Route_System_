@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Shortest path (by duration)</h2>
+<form method="post">{% csrf_token %}
+  {{ form.as_p }}
+  <button type="submit">Find shortest</button>
+</form>
+
+{% if error %}
+  <p style="color:red">{{ error }}</p>
+{% elif path %}
+  <h3>Path</h3>
+  <p>{{ path|join:" → " }}</p>
+  <p>Total duration: {{ distance }} minutes</p>
+{% endif %}
+{% endblock %}
