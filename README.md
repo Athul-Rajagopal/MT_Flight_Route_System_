@@ -40,7 +40,6 @@ SECRET_KEY=django-insecure-temp-secret-key
 
 ### 5. Apply migrations
 ```sh
-python manage.py makemigrations
 python manage.py migrate
 ```
 
